@@ -1,0 +1,887 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fangning Bai — Game Design & Spatial Narrative</title>
+<meta name="description" content="Selected work by Fangning Bai: narrative game design, arcade systems, VR ecology, and a physical installation about an abandoned monastery.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;1,6..72,300;1,6..72,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23F6F4F0'/%3E%3Crect x='7' y='7' width='18' height='18' fill='none' stroke='%231A1914' stroke-width='2'/%3E%3C/svg%3E">
+</head>
+<body>
+
+<header class="site-head" id="top">
+  <div class="wrap head-inner">
+    <a class="brand" href="#top">
+      <span class="brand-en">Fangning Bai</span>
+      <span class="brand-cn">白芳宁</span>
+    </a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#work">Work</a>
+      <a href="#project-01">01</a>
+      <a href="#project-02">02</a>
+      <a href="#project-03">03</a>
+      <a href="#project-04">04</a>
+      <a href="#about">About</a>
+      <a class="nav-contact" href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <!-- ───────────────────────── hero ───────────────────────── -->
+  <section class="hero wrap">
+    <div class="hero-top">
+      <p class="mono dim">Selected work</p>
+      <p class="mono dim">Beijing, CN</p>
+    </div>
+
+    <h1 class="hero-title">
+      I design games and spaces about the moment
+      someone decides <em>whether to act.</em>
+    </h1>
+
+    <div class="hero-foot">
+      <p class="hero-note">
+        Four projects across narrative game design, arcade systems, virtual reality
+        and physical installation. The methods change; the question does not.
+      </p>
+      <dl class="hero-facts">
+        <div><dt>Practice</dt><dd>Game design, spatial narrative</dd></div>
+        <div><dt>Tools</dt><dd>Unity, Blender, projection mapping</dd></div>
+        <div><dt>Contact</dt><dd><a href="mailto:13041237849@163.com">13041237849@163.com</a></dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <figure class="bleed bleed--tall reveal">
+    <img src="assets/img/between-hero.webp" alt="Between Us, an installation shaped like a chapel wrapped in a translucent skin, lit by projected blood-vessel patterns.">
+    <figcaption class="wrap fig-cap">
+      <span class="mono">Between Us</span>
+      <span class="mono dim">Installation view — vulcanised latex, projection mapping, 2 m</span>
+    </figcaption>
+  </figure>
+
+  <!-- ───────────────────────── index ───────────────────────── -->
+  <section class="index wrap" id="work">
+    <div class="sec-head">
+      <p class="mono label">Index</p>
+      <h2 class="sec-title">Four projects</h2>
+    </div>
+
+    <ul class="rows" id="rows">
+      <li>
+        <a href="#project-01" data-preview="assets/img/bystander-hero.webp">
+          <span class="row-num mono">01</span>
+          <span class="row-title">The Bystander</span>
+          <span class="row-kind mono">Narrative game</span>
+          <span class="row-arrow" aria-hidden="true">↗</span>
+        </a>
+      </li>
+      <li>
+        <a href="#project-02" data-preview="assets/img/rage-street.webp">
+          <span class="row-num mono">02</span>
+          <span class="row-title">Get Out of My Way</span>
+          <span class="row-kind mono">Arcade driving</span>
+          <span class="row-arrow" aria-hidden="true">↗</span>
+        </a>
+      </li>
+      <li>
+        <a href="#project-03" data-preview="assets/img/frog-hero.webp">
+          <span class="row-num mono">03</span>
+          <span class="row-title">Super Frog</span>
+          <span class="row-kind mono">VR exploration</span>
+          <span class="row-arrow" aria-hidden="true">↗</span>
+        </a>
+      </li>
+      <li>
+        <a href="#project-04" data-preview="assets/img/between-install.webp">
+          <span class="row-num mono">04</span>
+          <span class="row-title">Between Us</span>
+          <span class="row-kind mono">Installation</span>
+          <span class="row-arrow" aria-hidden="true">↗</span>
+        </a>
+      </li>
+    </ul>
+    <div class="cursor-preview" id="preview" aria-hidden="true"><img alt="" id="preview-img"></div>
+  </section>
+
+  <!-- ───────────────────────── 01 The Bystander ───────────────────────── -->
+  <article class="project" id="project-01">
+    <div class="wrap">
+      <header class="proj-head reveal">
+        <p class="mono label"><span class="num">01</span> Narrative game</p>
+        <h2 class="proj-title">The Bystander <span class="cn">旁观者</span></h2>
+        <p class="proj-lede">A school bullying story told four times, from four positions of silence.</p>
+        <dl class="spec">
+          <div><dt>Role</dt><dd>Game design, narrative &amp; level design, character design</dd></div>
+          <div><dt>Scope</dt><dd>Personal project</dd></div>
+          <div><dt>Built in</dt><dd>Unity</dd></div>
+          <div><dt>Core verbs</dt><dd>Explore, collect, choose</dd></div>
+        </dl>
+      </header>
+    </div>
+
+    <figure class="bleed reveal">
+      <img src="assets/img/bystander-hero.webp" alt="A foggy millennial-era alley at dawn, rendered in a muted teal palette.">
+      <figcaption class="wrap fig-cap">
+        <span class="mono">The Bystander</span>
+        <span class="mono dim">Environment study — the route Lin Xiaoxiao takes to school</span>
+      </figcaption>
+    </figure>
+
+    <div class="wrap">
+      <div class="cols reveal">
+        <div class="col-label"><p class="mono label">Overview</p></div>
+        <div class="col-body prose">
+          <p class="lead">
+            Lin Xiaoxiao, fifteen, is accused of stealing a pencil case. The rumour
+            travels faster than any denial she can make.
+          </p>
+          <p>
+            The game refuses to hand you the hero. You play the victim, her only
+            friend, her homeroom teacher, and her parents — one playthrough each,
+            and once a chapter opens you cannot switch out of it. Each of them sees
+            a fragment. None of them sees the whole.
+          </p>
+          <p>
+            There is no combat. Play is environmental: read the room, examine the
+            objects left behind, and answer people in a way that has no correct
+            option marked. Four of the five choice tendencies on offer — silence,
+            rumour, deflection, self-interest — quietly close the door on the rescue.
+            The fifth, the one that asks a question out loud, is the only one that
+            keeps it open.
+          </p>
+        </div>
+      </div>
+
+      <div class="statement reveal">
+        <p>
+          Saving someone is not the work of one person. It is four people
+          <em>declining to look away</em> — and the game is built so that missing
+          even one of them ends the story badly.
+        </p>
+      </div>
+
+      <div class="cols reveal">
+        <div class="col-label"><p class="mono label">Research</p></div>
+        <div class="col-body prose">
+          <p>
+            The setting is a Chinese campus at the turn of the millennium, a period
+            when collective identity was strong and disagreement was expensive.
+            Classrooms, corridors, the restroom, the library — closed spaces where
+            adults are present but rarely arrive in time.
+          </p>
+          <p>
+            A survey of 3,108 students by the China Youth &amp; Children Research
+            Center (2020–2022) found that 53.5% had experienced bullying at school.
+            The stories I was drawing on were not exceptional. That was the point.
+          </p>
+        </div>
+      </div>
+
+      <div class="stats reveal">
+        <div>
+          <p class="stat-num">32.5<span>%</span></p>
+          <p class="stat-cap">of students worldwide experience school violence and bullying. UNESCO</p>
+        </div>
+        <div>
+          <p class="stat-num">53.5<span>%</span></p>
+          <p class="stat-cap">of 3,108 students surveyed in China had been bullied at school. China Youth &amp; Children Research Center, 2020–2022</p>
+        </div>
+        <div>
+          <p class="stat-num">46.7<span>%</span></p>
+          <p class="stat-cap">of those victims were middle-school students — Lin Xiaoxiao's age</p>
+        </div>
+      </div>
+
+      <div class="sub-head reveal">
+        <p class="mono label">Structure</p>
+        <h3>Four chapters, one locked perspective each</h3>
+      </div>
+
+      <ol class="chapters reveal">
+        <li>
+          <span class="mono ch-num">Playthrough 1</span>
+          <h4>Lin Xiaoxiao</h4>
+          <p class="mono ch-role">The victim</p>
+          <p>Fear, suppression, self-doubt. She leaves evidence where she can and says
+          what she is able to say; most of her choices only document how little room
+          she has.</p>
+        </li>
+        <li>
+          <span class="mono ch-num">Playthrough 2</span>
+          <h4>Su Yuqing</h4>
+          <p class="mono ch-role">The friend</p>
+          <p>Search the library, find the pencil case, clear the name. The first
+          character with the freedom to move — and the first to be punished for using it.</p>
+        </li>
+        <li>
+          <span class="mono ch-num">Playthrough 3</span>
+          <h4>The homeroom teacher</h4>
+          <p class="mono ch-role">The institution</p>
+          <p>Between the school's need for calm and a parent asking for leniency.
+          File it quietly, or report it and carry the cost.</p>
+        </li>
+        <li>
+          <span class="mono ch-num">Playthrough 4</span>
+          <h4>The parents</h4>
+          <p class="mono ch-role">The last line</p>
+          <p>Away on business, hard to reach. Read the missed calls as nagging, or
+          come home. Awareness is the final defence, and it is usually late.</p>
+        </li>
+      </ol>
+
+      <div class="cols reveal">
+        <div class="col-label"><p class="mono label">Endings</p></div>
+        <div class="col-body">
+          <div class="endings">
+            <div>
+              <p class="mono tag">I — Tragic</p>
+              <p>One act of indifference anywhere in four playthroughs and the
+              conditions fail. The theft is never resolved, the bullying continues,
+              no adult arrives in time. Her depression flares and she jumps.</p>
+            </div>
+            <div>
+              <p class="mono tag">II — Redemption</p>
+              <p>All four hold. The friend produces the evidence, the teacher reports
+              it, the parents come home. The tragedy is prevented not by courage but
+              by attendance.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="wrap">
+      <div class="sub-head reveal">
+        <p class="mono label">Cast</p>
+        <h3>Four ways of being in the same corridor</h3>
+      </div>
+      <div class="cast reveal">
+        <figure>
+          <img src="assets/img/char-1-p.webp" alt="Lin Xiaoxiao crouching by a window." loading="lazy">
+          <figcaption>
+            <p class="cast-name">Lin Xiaoxiao, 15</p>
+            <p>Introverted, careful, quietly furious. Puts what she cannot say into
+            the margins of her notebooks.</p>
+          </figcaption>
+        </figure>
+        <figure>
+          <img src="assets/img/char-2-p.webp" alt="Su Yuqing standing at the school gate." loading="lazy">
+          <figcaption>
+            <p class="cast-name">Su Yuqing, 15</p>
+            <p>The only friend. Doesn't join the rumour, goes to the library instead,
+            and is the first person in the story to speak.</p>
+          </figcaption>
+        </figure>
+        <figure>
+          <img src="assets/img/char-3-p.webp" alt="The homeroom teacher holding a folder." loading="lazy">
+          <figcaption>
+            <p class="cast-name">The homeroom teacher</p>
+            <p>Competent, tired, accountable to a school that would prefer the
+            incident not to exist.</p>
+          </figcaption>
+        </figure>
+        <figure>
+          <img src="assets/img/char-4-p.webp" alt="Lin Xiaoxiao's father at his desk." loading="lazy">
+          <figcaption>
+            <p class="cast-name">Lin's father</p>
+            <p>Frequently elsewhere. The one who could have answered the phone.</p>
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+
+    <div class="wrap">
+      <div class="sub-head reveal">
+        <p class="mono label">World</p>
+        <h3>Places where a teenager is alone</h3>
+      </div>
+      <div class="gallery reveal">
+        <figure class="g-wide">
+          <img src="assets/img/bystander-canteen.webp" alt="An empty school canteen with long tables." loading="lazy">
+          <figcaption><span class="mono fig-num">Fig. 01</span> Canteen — where the room decides who sits where.</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/img/bystander-office.webp" alt="The teacher's office lined with bookshelves." loading="lazy">
+          <figcaption><span class="mono fig-num">Fig. 02</span> Staff office.</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/img/bystander-living.webp" alt="A 1990s Chinese living room with a floral sofa." loading="lazy">
+          <figcaption><span class="mono fig-num">Fig. 03</span> The family flat — furnished, and empty most evenings.</figcaption>
+        </figure>
+      </div>
+      <p class="prose note reveal">
+        Clues are ordinary objects: a textbook with a folded corner, a note passed
+        under a desk, the pressed-flat stub of a pencil. They are spread across
+        characters, so no single playthrough can assemble the truth — only four
+        of them, read together, will do.
+      </p>
+    </div>
+  </article>
+
+  <!-- ───────────────────────── 02 Get Out of My Way ───────────────────────── -->
+  <article class="project project--tint" id="project-02">
+    <div class="wrap">
+      <header class="proj-head reveal">
+        <p class="mono label"><span class="num">02</span> Arcade driving</p>
+        <h2 class="proj-title">Get Out of My Way</h2>
+        <p class="proj-lede">A road-rage game about the twenty minutes between your front door and your desk.</p>
+        <dl class="spec">
+          <div><dt>Role</dt><dd>Design, environment art, character &amp; vehicle rigging</dd></div>
+          <div><dt>Scope</dt><dd>Solo project, 2026.08</dd></div>
+          <div><dt>Engine</dt><dd>Unity</dd></div>
+          <div><dt>Core verbs</dt><dd>Drive, ram, shoot</dd></div>
+        </dl>
+      </header>
+
+      <figure class="fig fig--flush reveal">
+        <img src="assets/img/rage-hero.webp" alt="Key art: a yellow pickup truck in a low-poly city, the driver leaning out of the window shouting.">
+        <figcaption><span class="mono fig-num">Fig. 01</span> Key art — the commute as a demolition derby.</figcaption>
+      </figure>
+    </div>
+
+    <div class="wrap">
+      <div class="cols reveal">
+        <div class="col-label"><p class="mono label">Overview</p></div>
+        <div class="col-body prose">
+          <p class="lead">
+            You are a middle-aged office worker. You are going to work. The road
+            has other plans.
+          </p>
+          <p>
+            Traffic starts normal and degrades on purpose: illegal parking, lane
+            cutting, wrong-way drivers, delivery bikes on the pavement. Your
+            patience is the actual health bar. As it thins, the game hands you
+            tools — first a heavier bumper, then a weapon — and the objective never
+            changes. Get to work.
+          </p>
+          <p>
+            It is a joke about the commute that turns into a joke about the person
+            commuting. The destination stays fixed while the player escalates, which
+            is exactly the loop that makes road rage recognisable.
+          </p>
+        </div>
+      </div>
+
+      <div class="cols reveal">
+        <div class="col-label"><p class="mono label">Research</p></div>
+        <div class="col-body prose">
+          <p>
+            96% of U.S. drivers reported aggressive driving behaviour in the past
+            year (AAA Foundation). 61.4% of Chinese drivers say a slow or delayed
+            green light is enough to frustrate them. The behaviour is not rare; it
+            is the default state of a person who is late.
+          </p>
+        </div>
+      </div>
+
+      <figure class="fig reveal">
+        <img src="assets/img/rage-street.webp" alt="A low-poly city street with a man in a suit standing between vehicles." loading="lazy">
+        <figcaption><span class="mono fig-num">Fig. 02</span> In-game street — stylised low-poly blocks, readable silhouettes at speed.</figcaption>
+      </figure>
+
+      <div class="sub-head reveal">
+        <p class="mono label">Mechanics</p>
+        <h3>Three verbs, five stages</h3>
+      </div>
+
+      <div class="verbs reveal">
+        <div>
+          <p class="mono tag">Drive</p>
+          <p>Accelerate, steer, dodge. The first ten minutes are only this.</p>
+        </div>
+        <div>
+          <p class="mono tag">Ram</p>
+          <p>Smash through vehicles, signs and bikes. The street becomes debris.</p>
+        </div>
+        <div>
+          <p class="mono tag">Shoot</p>
+          <p>Pick up weapons and ammunition. Hostile drivers stop being obstacles
+          and start being targets.</p>
+        </div>
+      </div>
+
+      <div class="stage-row reveal">
+        <figure><img src="assets/img/rage-road.webp" alt="A yellow truck driving down a wide street." loading="lazy"><figcaption>Clear road — learn the controls</figcaption></figure>
+        <figure>
+          <div class="tri">
+            <img src="assets/img/rage-lv1.webp" alt="City street with light traffic." loading="lazy">
+            <img src="assets/img/rage-lv2.webp" alt="Dense traffic at an intersection." loading="lazy">
+            <img src="assets/img/rage-lv3.webp" alt="Congested road with multiple vehicles." loading="lazy">
+          </div>
+          <figcaption>Congestion — violations become the obstacle</figcaption>
+        </figure>
+      </div>
+
+      <div class="cols reveal">
+        <div class="col-label"><p class="mono label">Pacing</p></div>
+        <div class="col-body">
+          <div class="emotion" role="list">
+            <div role="listitem"><span class="mono e-lv">Calm</span><p>Smooth roads, empty streets. Learn the car.</p></div>
+            <div role="listitem"><span class="mono e-lv">Annoyed</span><p>Violations start. Everything slows down.</p></div>
+            <div role="listitem"><span class="mono e-lv">Angry</span><p>Roads blocked. Weapons unlock.</p></div>
+            <div role="listitem"><span class="mono e-lv">Rage</span><p>Total chaos. Combat mode.</p></div>
+            <div role="listitem"><span class="mono e-lv">Vent</span><p>Maximum destruction, full power.</p></div>
+            <div role="listitem"><span class="mono e-lv">Release</span><p>Roads clear. Arrival.</p></div>
+          </div>
+          <p class="prose small">
+            Guidance inverts as the level progresses: early signage points the way,
+            later the HUD loses its route and the player navigates by landmarks.
+            The city stops helping, which is what a bad commute feels like.
+          </p>
+        </div>
+      </div>
+
+      <figure class="fig fig--med reveal">
+        <img src="assets/img/rage-map.webp" alt="A city road network map with routes marked." loading="lazy">
+        <figcaption><span class="mono fig-num">Fig. 03</span> Road network — residential, commercial, green space and waterways, connected into a multi-node grid.</figcaption>
+      </figure>
+
+      <figure class="fig reveal">
+        <img src="assets/img/rage-rig.webp" alt="Screenshots of a rigged character and a sprite sheet in the engine editor." loading="lazy">
+        <figcaption><span class="mono fig-num">Fig. 04</span> Rigging and animation — character skeleton, sprite passes, vehicle binding.</figcaption>
+      </figure>
+    </div>
+  </article>
+
+  <!-- ───────────────────────── 03 Super Frog ───────────────────────── -->
+  <article class="project" id="project-03">
+    <div class="wrap">
+      <header class="proj-head reveal">
+        <p class="mono label"><span class="num">03</span> VR exploration</p>
+        <h2 class="proj-title">Super Frog</h2>
+        <p class="proj-lede">You are a frog. The forest is dying. You are going to eat the poison.</p>
+        <dl class="spec">
+          <div><dt>Role</dt><dd>Design, environment art, VR interaction</dd></div>
+          <div><dt>Platform</dt><dd>PC VR</dd></div>
+          <div><dt>Engine</dt><dd>Unity</dd></div>
+          <div><dt>Core verbs</dt><dd>Leap, swallow, spit</dd></div>
+        </dl>
+      </header>
+
+      <figure class="bleed reveal">
+        <img src="assets/img/frog-hero.webp" alt="Super Frog, a green frog with its tongue out, in a sunlit forest.">
+        <figcaption class="wrap fig-cap">
+          <span class="mono">Super Frog</span>
+          <span class="mono dim">A mutated frog in the last surviving forest</span>
+        </figcaption>
+      </figure>
+
+      <div class="wrap">
+        <div class="cols reveal">
+          <div class="col-label"><p class="mono label">Overview</p></div>
+          <div class="col-body prose">
+            <p class="lead">
+              A stylised-realistic survival game about ecological restoration, played
+              from thirty centimetres off the ground.
+            </p>
+            <p>
+              The Sacred Tree is nearly dead. Insects, pollutants and contaminated
+              water have spread outward from it, and the forest has been shrinking
+              for years. You play the frog that crawled out of the sewer — mutated,
+              hungry, and able to swallow what is poisoning the place.
+            </p>
+            <p>
+              Swallowed pollutants damage you, so every trip is a race: cross the
+              swamp, collect what shouldn't be there, carry it back to the
+              purification altar at the tree, and spit it out. Purify enough of the
+              radius and the colour of the world changes before you do.
+            </p>
+          </div>
+        </div>
+
+        <div class="statement reveal">
+          <p>
+            In flat screen, a frog is a character. In VR, it is a
+            <em>body with a tongue</em> — and the mechanic is the anatomy.
+          </p>
+        </div>
+
+        <div class="cols reveal">
+          <div class="col-label"><p class="mono label">Why VR</p></div>
+          <div class="col-body prose">
+            <p>
+              Jumping, reaching and tongue-based interaction are the frog's natural
+              abilities, so mapping them to the player's own movements collapses the
+              distance between controller and creature. Holding the grip charges a
+              leap; releasing launches you where you are facing. The aim is genuinely
+              your head.
+            </p>
+            <p>
+              That directness is also the argument: you cannot feel responsible for a
+              habitat you are only watching.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="wrap">
+        <div class="cols reveal">
+          <div class="col-label"><p class="mono label">Research</p></div>
+          <div class="col-body prose">
+            <p>
+              UNEP identifies chemical pollution — industrial wastewater, pesticides,
+              heavy metals, plastic — as one of the main drivers of global
+              biodiversity loss. Amphibians are among the hardest-hit groups, with
+              roughly 41% of species currently threatened with extinction.
+            </p>
+            <p>
+              Frogs are also unusually legible as a signal: their skin absorbs what
+              the water contains, so a declining population reads as a reading of the
+              environment itself.
+            </p>
+          </div>
+        </div>
+
+        <figure class="fig reveal">
+          <img src="assets/img/frog-research.webp" alt="A grid of photographs showing polluted wetlands and waste." loading="lazy">
+          <figcaption><span class="mono fig-num">Fig. 01</span> Field references — the visual vocabulary the swamp was built from.</figcaption>
+        </figure>
+
+        <div class="sub-head reveal">
+          <p class="mono label">Level design</p>
+          <h3>A radial forest, easy at the centre</h3>
+        </div>
+
+        <figure class="fig reveal">
+          <img src="assets/img/frog-level.webp" alt="Top-down view of the forest with concentric pollution zones." loading="lazy">
+          <figcaption><span class="mono fig-num">Fig. 02</span> Sacred Tree at the centre; pollution density increases with distance.</figcaption>
+        </figure>
+
+        <div class="pair pair--text reveal">
+          <div class="pair-copy">
+            <p>
+              The map is a single circle with the altar at its centre. Near the tree
+              the water is lightly polluted, insects are passive, and the walk back
+              is short. At the rim the ground is toxic, the creatures are aggressive,
+              and hauling a full stomach across the map is the actual challenge.
+            </p>
+            <p>
+              Difficulty is therefore spatial rather than scripted: players choose
+              their own risk curve by choosing how far out to forage, and the
+              purified zone grows visibly behind them.
+            </p>
+          </div>
+          <figure>
+            <img src="assets/img/frog-vr.webp" alt="Three in-game screenshots of the swamp in VR." loading="lazy">
+            <figcaption>In-headset views — the swamp, the altar, the return trip.</figcaption>
+          </figure>
+        </div>
+
+        <div class="sub-head reveal">
+          <p class="mono label">Playtest</p>
+          <h3>What broke, and what it taught the design</h3>
+        </div>
+
+        <ol class="findings reveal">
+          <li>
+            <span class="mono f-num">01</span>
+            <p>The tongue is poor at small moving targets and needed repeated
+            adjustment. Aiming assistance replaced precision, because frustration was
+            breaking immersion faster than accuracy was building it.</p>
+          </li>
+          <li>
+            <span class="mono f-num">02</span>
+            <p>The leap feels novel but landing on the altar is unreliable. The altar
+            footprint grew, and the charge curve was softened at low power.</p>
+          </li>
+          <li>
+            <span class="mono f-num">03</span>
+            <p>After the first purification loop the rhythm settles. The build needs
+            more variety in the middle — new hazards, not more pollutants.</p>
+          </li>
+        </ol>
+
+        <figure class="fig fig--mid reveal">
+          <img src="assets/img/frog-outcomes.webp" alt="Screenshots of the forest at different stages of purification." loading="lazy">
+          <figcaption><span class="mono fig-num">Fig. 03</span> Outcomes — the forest shifting from dead grey to green as zones are cleared.</figcaption>
+        </figure>
+
+        <p class="prose note reveal">
+          <a class="text-link" href="https://youtu.be/s47lYqoze3U" target="_blank" rel="noopener">Watch the gameplay capture <span aria-hidden="true">↗</span></a>
+        </p>
+      </div>
+    </div>
+  </article>
+
+  <!-- ───────────────────────── 04 Between Us ───────────────────────── -->
+  <article class="project project--dark" id="project-04">
+    <div class="wrap">
+      <header class="proj-head reveal">
+        <p class="mono label"><span class="num">04</span> Installation</p>
+        <h2 class="proj-title">Between Us</h2>
+        <p class="proj-lede">A century-old monastery, rebuilt as a body that remembers.</p>
+        <dl class="spec">
+          <div><dt>Role</dt><dd>Research, concept, fabrication, projection</dd></div>
+          <div><dt>Site</dt><dd>Baiwang Mountain Monastery, Haidian, Beijing</dd></div>
+          <div><dt>Materials</dt><dd>Vulcanised latex, steel, light, sound</dd></div>
+          <div><dt>Scale</dt><dd>2 m object, mapped interior</dd></div>
+        </dl>
+      </header>
+
+      <figure class="fig fig--flush reveal">
+        <img src="assets/img/between-install.webp" alt="The installation in a dark gallery, a chapel-shaped form glowing with projected red vessel patterns.">
+        <figcaption><span class="mono fig-num">Fig. 01</span> Installation view — the skin breathes; the walls carry what the surface cannot.</figcaption>
+      </figure>
+
+      <div class="cols reveal">
+        <div class="col-label"><p class="mono label">Overview</p></div>
+        <div class="col-body prose">
+          <p class="lead">
+            On Baiwang Mountain there is a Catholic monastery that has not held a
+            mass in decades. It is not empty.
+          </p>
+          <p>
+            Built as a monastery, it has since been a priests' nursing home, a
+            school, a hospital and rehabilitation centre, a military base, and — for
+            the last several years — a yard kept by an elderly caretaker and three
+            dogs. Each use left something. Nothing was ever fully dismantled.
+          </p>
+          <p>
+            Between Us takes the building's outline and stretches a translucent skin
+            over it, then projects into that skin so the surface appears to breathe.
+            Traces from different periods surface and fade. The architecture is not
+            restored; it is given a body and allowed to keep living.
+          </p>
+        </div>
+      </div>
+
+      <div class="statement reveal">
+        <p>
+          When a space loses its original function, can it gain new meaning —
+          and does it, in turn, <em>quietly shape the people who inhabit it?</em>
+        </p>
+      </div>
+    </div>
+
+    <div class="wrap">
+      <div class="sub-head reveal">
+        <p class="mono label">Field research</p>
+        <h3>Five uses, five dialogues</h3>
+      </div>
+
+      <div class="dialects reveal">
+        <div><span class="mono d-idx">01</span><p class="d-name">Monastery</p><p class="mono d-rel">Human ↔ God</p></div>
+        <div><span class="mono d-idx">02</span><p class="d-name">School</p><p class="mono d-rel">Human ↔ Knowledge</p></div>
+        <div><span class="mono d-idx">03</span><p class="d-name">Hospital</p><p class="mono d-rel">Human ↔ Life</p></div>
+        <div><span class="mono d-idx">04</span><p class="d-name">Military base</p><p class="mono d-rel">Human ↔ Power</p></div>
+        <div><span class="mono d-idx">05</span><p class="d-name">Old man &amp; dog</p><p class="mono d-rel">Human ↔ Memory</p></div>
+      </div>
+
+      <div class="pair pair--text reverse reveal">
+        <figure>
+          <img src="assets/img/between-field.webp" alt="An archival grid of black and white photographs of the monastery through its different uses." loading="lazy">
+          <figcaption><span class="mono fig-num">Fig. 02</span> Archival sequence — the same rooms under five different programmes.</figcaption>
+        </figure>
+        <div class="pair-copy prose">
+          <p>
+            Walking the site with the caretaker changed the premise. The building is
+            not abandoned so much as reassigned: cats in the cloister, climbing
+            plants taking the facade, a dog asleep in the chapel. The traces were not
+            only historical — some of them were alive.
+          </p>
+          <p>
+            I recorded what could be seen — architecture, trees, moss, birds, the
+            caretaker's three dogs — and what could not: time, silence, humidity,
+            seasonal change, material decay, the slow succession of one ecosystem
+            over another.
+          </p>
+        </div>
+      </div>
+
+      <div class="sub-head reveal">
+        <p class="mono label">Concept development</p>
+        <h3>Three experiments, each one further from the building</h3>
+      </div>
+
+      <div class="experiments reveal">
+        <div>
+          <p class="mono tag">Experiment 01</p>
+          <h4>From the viewpoint of the guard dog</h4>
+          <p>A dog as silent witness — understanding the building through smell and
+          sound rather than history. Formally attractive, but the evidence was too
+          thin to build on.</p>
+        </div>
+        <div>
+          <p class="mono tag">Experiment 02</p>
+          <h4>From architectural history to five stages</h4>
+          <p>Karl Jaspers' Axial Age reframed the building's changes as shifts in
+          human thought. Five separate spaces felt illustrative; the idea that
+          history accumulates in one place did not.</p>
+        </div>
+        <div>
+          <p class="mono tag">Experiment 03</p>
+          <h4>Does space shape the people within it?</h4>
+          <p>Architecture and inhabitant as symbionts. Cracks, worn surfaces, repairs
+          and new growth became evidence of two parties shaping each other.</p>
+        </div>
+      </div>
+
+      <figure class="pair-two reveal">
+        <img src="assets/img/between-concept.webp" alt="A hand-drawn diagram of a chapel model with two projectors and lighting notes." loading="lazy">
+        <img src="assets/img/between-render.webp" alt="A semi-transparent render of the chapel form with vessel-like veins." loading="lazy">
+      </figure>
+      <p class="mono cap-line reveal">Fig. 03 — Projection rig sketch: two projectors, lighting inside the model, audio at the base.</p>
+
+      <div class="sub-head reveal">
+        <p class="mono label">Material</p>
+        <h3>Looking for a skin, not a surface</h3>
+      </div>
+
+      <div class="cols reveal">
+        <div class="col-label"><p class="mono label">Iterations</p></div>
+        <div class="col-body prose">
+          <p>
+            Silicone gave the softness and translucency I wanted at small scale and
+            failed at two metres — the seams read as seams, and the effect looked
+            synthetic rather than alive. Sheepskin had the opposite problem: real
+            texture, but the animal was too present and the abstraction disappeared.
+          </p>
+          <p>
+            Vulcanised latex was the compromise that worked: stretchable,
+            semi-transparent, and organic enough to hold projection without looking
+            like a prop. The cross on the roof stayed, so the form could be read as
+            an evolution of the chapel rather than a replacement for it.
+          </p>
+        </div>
+      </div>
+
+      <figure class="fig reveal">
+        <img src="assets/img/between-material.webp" alt="Photographs of material tests: latex sheets, moulds, and a hanging skin." loading="lazy">
+        <figcaption><span class="mono fig-num">Fig. 04</span> Material tests — silicone, sheepskin, latex; the failures are part of the record.</figcaption>
+      </figure>
+
+      <div class="sub-head reveal">
+        <p class="mono label">Visual system</p>
+        <h3>Cracks, roots, vessels</h3>
+      </div>
+
+      <div class="cols reveal">
+        <div class="col-label"><p class="mono label">Language</p></div>
+        <div class="col-body prose">
+          <p>
+            Wall cracks and peeling paint came first, then plant root systems, then
+            blood vessels. The three share a structure — bifurcation, extension,
+            convergence, growth — so drawing them from the same family made the
+            building legible as an organism without illustrating a body.
+          </p>
+          <p>
+            Static painting could only record one moment. Animated projection let the
+            surface breathe and pulse, which is the difference between a texture and
+            a living thing.
+          </p>
+        </div>
+      </div>
+
+      <div class="trio reveal">
+        <figure><img src="assets/img/between-texture.webp" alt="Close-up textures of red blood vessel networks." loading="lazy"><figcaption class="mono">Vessel studies</figcaption></figure>
+        <figure><img src="assets/img/between-monastery.webp" alt="The monastery facade overgrown with trees." loading="lazy"><figcaption class="mono">The site, overgrown</figcaption></figure>
+        <figure><img src="assets/img/between-cross.webp" alt="A wooden cross lit by projected lava-like light." loading="lazy"><figcaption class="mono">Detail — the cross</figcaption></figure>
+      </div>
+
+      <p class="prose note reveal">
+        The project was not an attempt to preserve the monastery. It was a way of
+        asking whether a building that has outlived its purpose can still be said to
+        have a life — and what it does to the people who keep returning to it.
+      </p>
+    </div>
+  </article>
+
+  <!-- ───────────────────────── about ───────────────────────── -->
+  <section class="about wrap" id="about">
+    <div class="sec-head reveal">
+      <p class="mono label">About</p>
+      <h2 class="sec-title">Working between the screen and the room</h2>
+    </div>
+
+    <div class="about-grid">
+      <div class="about-copy prose reveal">
+        <p class="lead">
+          I am a designer working across game design and spatial design — interactive
+          systems in Unity, and physical objects that treat architecture as something
+          alive.
+        </p>
+        <p>
+          My projects start from observation rather than concept. A campus where
+          everyone looks away. A commute that turns an ordinary man into a hazard. A
+          forest that is dying quietly enough that nobody notices. A monastery that
+          refuses to stay abandoned. In each case the question is the same: what does
+          a place, or a system, ask of the person inside it — and what happens when
+          they decline.
+        </p>
+        <p>
+          I like work that is specific about mechanics. A narrative only means
+          something if the rules make the choice expensive, and an installation only
+          works if the material is honest about what it is.
+        </p>
+      </div>
+
+      <aside class="about-side reveal">
+        <div class="side-block">
+          <p class="mono label">Capabilities</p>
+          <ul class="plain">
+            <li>Narrative &amp; systems design</li>
+            <li>Level design and pacing</li>
+            <li>3D modelling, texturing, rigging</li>
+            <li>VR interaction design</li>
+            <li>Projection mapping</li>
+            <li>Physical fabrication &amp; material tests</li>
+            <li>Field research and documentation</li>
+          </ul>
+        </div>
+        <div class="side-block">
+          <p class="mono label">Tools</p>
+          <ul class="plain">
+            <li>Unity</li>
+            <li>Blender</li>
+            <li>Photoshop</li>
+            <li>Projection &amp; compositing</li>
+          </ul>
+        </div>
+        <div class="side-block">
+          <p class="mono label">Languages</p>
+          <ul class="plain">
+            <li>Chinese — native</li>
+            <li>English — working</li>
+          </ul>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ───────────────────────── contact ───────────────────────── -->
+  <footer class="contact" id="contact">
+    <div class="wrap">
+      <p class="mono label">Contact</p>
+      <p class="contact-line reveal">
+        Available for a conversation about games, spaces,
+        <br class="br-lg">or the space between them.
+      </p>
+      <div class="contact-row">
+        <a class="contact-mail" href="mailto:13041237849@163.com">13041237849@163.com</a>
+        <p class="mono dim">Beijing, China · GMT+8</p>
+      </div>
+      <div class="foot-bottom">
+        <p class="mono dim">© 2026 Fangning Bai</p>
+        <p class="mono dim">All images and projects by the author.</p>
+        <a class="mono dim to-top" href="#top">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+</main>
+
+<div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-label="Image viewer">
+  <button class="lb-close" id="lb-close" aria-label="Close">Close ✕</button>
+  <img alt="" id="lb-img">
+</div>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>

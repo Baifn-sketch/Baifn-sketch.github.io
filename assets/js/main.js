@@ -88,6 +88,24 @@
     });
   }
 
+  /* ---------- film blocks (click to load YouTube) ---------- */
+  document.querySelectorAll('.film-frame[data-video]').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var id = btn.getAttribute('data-video');
+      if (!id) return;
+      var frame = document.createElement('iframe');
+      frame.src = 'https://www.youtube-nocookie.com/embed/' + id +
+                  '?autoplay=1&rel=0&modestbranding=1&playsinline=1';
+      frame.title = btn.getAttribute('aria-label') || 'Video';
+      frame.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+      frame.setAttribute('allowfullscreen', '');
+      btn.innerHTML = '';
+      btn.appendChild(frame);
+      btn.classList.add('is-playing');
+      btn.style.cursor = 'default';
+    }, { once: true });
+  });
+
   /* ---------- lightbox ---------- */
   var lb = document.getElementById('lightbox');
   var lbImg = document.getElementById('lb-img');
